@@ -24,7 +24,7 @@ Currently, I'm strengthening my Java fundamentals, learning JDBC and SQL, and pr
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python" />
+  <img src="https://skillicons.dev/icons?i=java" />
 </p>
 
 ### Database
